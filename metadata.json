@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix LogistiX Pro - Telemetría \u0026 Entregas",
+  "description": "Plataforma logística con App Móvil de Chofer y Dashboard Web Administrativo. Telemetría en tiempo real, control de combustible y OTIF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
